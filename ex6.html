@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حل التمرين السادس | prof abdelkader compta</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1e3a8a; --primary-light: #eff6ff;
+      --accent: #0f766e; --accent-light: #f0fdfa;
+      --success: #15803d; --success-light: #f0fdf4;
+      --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Cairo', Tahoma, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; direction: rtl; padding-bottom: 40px; }
+    header { background: linear-gradient(135deg, #1e3a8a 0%, #0f766e 100%); color: #fff; padding: 20px 16px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    header .brand { font-size: 0.9rem; letter-spacing: 1px; font-weight: 600; direction: ltr; display: inline-block; background: rgba(255,255,255,0.15); padding: 2px 12px; border-radius: 20px; }
+    header h1 { font-size: 1.4rem; margin-top: 6px; font-weight: 700; }
+    .container { max-width: 820px; margin: 18px auto; padding: 0 12px; }
+    .card { background: var(--card); border-radius: 14px; padding: 18px 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(15,23,42,0.06); border: 1px solid var(--border); }
+    .card h2 { font-size: 1.15rem; color: var(--primary); margin-bottom: 12px; padding-bottom: 6px; border-bottom: 2px solid var(--primary-light); }
+    .step-box { background: var(--primary-light); border-right: 4px solid var(--primary); padding: 12px 14px; border-radius: 8px; margin-bottom: 12px; }
+    .step-box.green { background: var(--success-light); border-right-color: var(--success); }
+    .step-title { font-weight: 700; color: var(--primary); margin-bottom: 4px; }
+    .step-box.green .step-title { color: var(--success); }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 320px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: center; }
+    th { background-color: var(--primary); color: #fff; font-weight: 700; }
+    tr:nth-child(even) td { background-color: #f8fafc; }
+    .text-right { text-align: right; }
+    .num { direction: ltr; display: inline-block; font-weight: 600; }
+    .total-row td { background: #e2e8f0 !important; font-weight: 700; color: #0f172a; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 20px; }
+    .nav-links a { text-decoration: none; background: #fff; color: var(--primary); border: 1px solid var(--primary); padding: 6px 14px; border-radius: 8px; font-size: 0.88rem; font-weight: 700; }
+    .nav-links a.active { background: var(--primary); color: #fff; }
+    footer { text-align: center; margin-top: 28px; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">prof abdelkader compta</div>
+    <h1>حل التمرين السادس</h1>
+  </header>
+  <div class="container">
+    <div class="card">
+      <h2>1️⃣ حساب المجاهيل في الميزانية الافتتاحية</h2>
+      <div class="step-box green">
+        <div class="step-title">أولاً: حساب الصندوق</div>
+        مجموع الأصول (<span class="num">3,800,000</span> دج) &minus; باقي الأصول (<span class="num">3,500,000</span> دج) = <strong><span class="num">300,000</span> دج</strong>
+      </div>
+      <div class="step-box green">
+        <div class="step-title">ثانياً: حساب رأس المال</div>
+        رأس المال = مجموع الأصول &minus; إجمالي الديون<br>
+        رأس المال = <span class="num">3,800,000 &minus; 1,000,000</span> = <strong><span class="num">2,800,000</span> دج</strong>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>2️⃣ الميزانية الافتتاحية بتاريخ 2026/01/02</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>الأصول</th>
+              <th>المبلغ (دج)</th>
+              <th>الخصوم</th>
+              <th>المبلغ (دج)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="text-right"><strong>الأصول غير الجارية</strong></td><td></td><td class="text-right"><strong>رؤوس الأموال الخاصة</strong></td><td></td></tr>
+            <tr><td class="text-right">البناءات</td><td><span class="num">1,400,000</span></td><td class="text-right">رأس المال</td><td style="color:var(--success);"><span class="num">2,800,000</span></td></tr>
+            <tr><td class="text-right">معدات النقل</td><td><span class="num">900,000</span></td><td class="text-right"><strong>مجموع رؤوس الأموال الخاصة</strong></td><td><strong><span class="num">2,800,000</span></strong></td></tr>
+            <tr><td class="text-right">معدات مكتب وإعلام آلي</td><td><span class="num">300,000</span></td><td class="text-right"><strong>الخصوم غير الجارية</strong></td><td></td></tr>
+            <tr><td class="text-right"><strong>مجموع الأصول غير الجارية</strong></td><td><strong><span class="num">2,600,000</span></strong></td><td class="text-right">اقتراضات لدى مؤسسات القرض</td><td><span class="num">1,000,000</span></td></tr>
+            <tr><td class="text-right"><strong>الأصول الجارية</strong></td><td></td><td class="text-right"><strong>مجموع الخصوم غير الجارية</strong></td><td><strong><span class="num">1,000,000</span></strong></td></tr>
+            <tr><td class="text-right">مخزونات البضائع</td><td><span class="num">400,000</span></td><td></td><td></td></tr>
+            <tr><td class="text-right">البنوك والحسابات الجارية</td><td><span class="num">500,000</span></td><td></td><td></td></tr>
+            <tr><td class="text-right">الصندوق</td><td style="color:var(--success);"><span class="num">300,000</span></td><td></td><td></td></tr>
+            <tr><td class="text-right"><strong>مجموع الأصول الجارية</strong></td><td><strong><span class="num">1,200,000</span></strong></td><td></td><td></td></tr>
+            <tr class="total-row">
+              <td class="text-right">المجموع العام للأصول</td>
+              <td><span class="num">3,800,000</span></td>
+              <td class="text-right">المجموع العام للخصوم</td>
+              <td><span class="num">3,800,000</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="nav-links">
+      <a href="ex1.html">التمرين 1</a>
+      <a href="ex2.html">التمرين 2</a>
+      <a href="ex3.html">التمرين 3</a>
+      <a href="ex4.html">التمرين 4</a>
+      <a href="ex5.html">التمرين 5</a>
+      <a href="ex6.html" class="active">التمرين 6</a>
+    </div>
+  </div>
+  <footer>&copy; 2026 prof abdelkader compta — جميع الحقوق محفوظة</footer>
+</body>
+</html>

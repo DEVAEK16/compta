@@ -1,0 +1,123 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حل التمرين الثاني | prof abdelkader compta</title>
+<style>
+  body { font-family: 'Segoe UI', Tahoma, Arial, sans-serif; background: #f1f5f9; color: #1e293b; margin: 0; padding: 16px; line-height: 1.6; }
+  .card { max-width: 820px; margin: 0 auto; background: #ffffff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 16px rgba(15,23,42,0.08); border: 1px solid #e2e8f0; }
+  .header { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: #ffffff; padding: 20px; text-align: center; }
+  .header h1 { margin: 0; font-size: 1.3rem; }
+  .header p { margin: 6px 0 0; font-size: 0.9rem; opacity: 0.9; }
+  .content { padding: 18px; }
+  .note { background: #eff6ff; border-right: 4px solid #2563eb; padding: 10px 12px; border-radius: 8px; font-size: 0.9rem; margin-bottom: 18px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .t-box { border: 1px solid #cbd5e1; border-radius: 10px; padding: 12px; background: #ffffff; }
+  .t-title { text-align: center; font-weight: bold; color: #1e3a8a; margin-bottom: 8px; font-size: 0.98rem; }
+  .t-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  .t-table th { border-bottom: 2px solid #1e3a8a; padding: 5px; width: 50%; color: #334155; }
+  .t-table th:first-child, .t-table td:first-child { border-left: 2px solid #1e3a8a; }
+  .t-table td { padding: 5px 6px; text-align: center; }
+  .t-table tr.total td { border-top: 2px solid #1e3a8a; font-weight: bold; color: #1e3a8a; background: #f8fafc; }
+  .solde { display: inline-block; border: 1px solid #0f766e; background: #f0fdfa; color: #0f766e; padding: 2px 6px; border-radius: 4px; font-weight: bold; }
+  .footer { text-align: center; padding: 14px; font-size: 0.85rem; color: #64748b; background: #f8fafc; border-top: 1px solid #e2e8f0; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <h1>حل التمرين الثاني: التسجيل في الحسابات (حرف T) وترصيدها</h1>
+    <p>السلسلة رقم 2 — prof abdelkader compta</p>
+  </div>
+  <div class="content">
+    <div class="note"><strong>ملاحظة:</strong> (ر.أ) رصيد أول المدة — (ر.م) رصيد مدين — (ر.د) رصيد دائن.</div>
+    <div class="grid">
+      <div class="t-box">
+        <div class="t-title">حـ/ 512 البنوك والحسابات الجارية</div>
+        <table class="t-table">
+          <tr><th>مدين (م)</th><th>دائن (د)</th></tr>
+          <tr><td>820,000 (ر.أ)</td><td>70,000 (04/02)</td></tr>
+          <tr><td>60,000 (04/27)</td><td>100,000 (04/11)</td></tr>
+          <tr><td></td><td>140,000 (04/19)</td></tr>
+          <tr><td></td><td><span class="solde">570,000 (ر.م)</span></td></tr>
+          <tr class="total"><td>880,000</td><td>880,000</td></tr>
+        </table>
+      </div>
+      <div class="t-box">
+        <div class="t-title">حـ/ 517 الحساب الجاري البريدي</div>
+        <table class="t-table">
+          <tr><th>مدين (م)</th><th>دائن (د)</th></tr>
+          <tr><td>140,000 (ر.أ)</td><td></td></tr>
+          <tr><td>170,000 (04/23)</td><td><span class="solde">310,000 (ر.م)</span></td></tr>
+          <tr class="total"><td>310,000</td><td>310,000</td></tr>
+        </table>
+      </div>
+      <div class="t-box">
+        <div class="t-title">حـ/ 53 الصندوق</div>
+        <table class="t-table">
+          <tr><th>مدين (م)</th><th>دائن (د)</th></tr>
+          <tr><td>190,000 (ر.أ)</td><td>60,000 (04/27)</td></tr>
+          <tr><td>50,000 (04/06)</td><td></td></tr>
+          <tr><td>130,000 (04/15)</td><td><span class="solde">310,000 (ر.م)</span></td></tr>
+          <tr class="total"><td>370,000</td><td>370,000</td></tr>
+        </table>
+      </div>
+      <div class="t-box">
+        <div class="t-title">حـ/ 411 الزبائن</div>
+        <table class="t-table">
+          <tr><th>مدين (م)</th><th>دائن (د)</th></tr>
+          <tr><td>280,000 (ر.أ)</td><td>170,000 (04/23)</td></tr>
+          <tr><td>250,000 (04/15)</td><td><span class="solde">360,000 (ر.م)</span></td></tr>
+          <tr class="total"><td>530,000</td><td>530,000</td></tr>
+        </table>
+      </div>
+      <div class="t-box">
+        <div class="t-title">حـ/ 401 موردو المخزونات والخدمات</div>
+        <table class="t-table">
+          <tr><th>مدين (م)</th><th>دائن (د)</th></tr>
+          <tr><td>140,000 (04/19)</td><td>350,000 (ر.أ)</td></tr>
+          <tr><td><span class="solde">370,000 (ر.د)</span></td><td>160,000 (04/11)</td></tr>
+          <tr class="total"><td>510,000</td><td>510,000</td></tr>
+        </table>
+      </div>
+      <div class="t-box">
+        <div class="t-title">حـ/ 409 الموردون المدينون (تسبيقات)</div>
+        <table class="t-table">
+          <tr><th>مدين (م)</th><th>دائن (د)</th></tr>
+          <tr><td>70,000 (04/02)</td><td><span class="solde">70,000 (ر.م)</span></td></tr>
+          <tr class="total"><td>70,000</td><td>70,000</td></tr>
+        </table>
+      </div>
+      <div class="t-box">
+        <div class="t-title">حـ/ 419 الزبائن الدائنون (تسبيقات)</div>
+        <table class="t-table">
+          <tr><th>مدين (م)</th><th>دائن (د)</th></tr>
+          <tr><td><span class="solde">50,000 (ر.د)</span></td><td>50,000 (04/06)</td></tr>
+          <tr class="total"><td>50,000</td><td>50,000</td></tr>
+        </table>
+      </div>
+      <div class="t-box">
+        <div class="t-title">حـ/ 380 البضائع المخزنة</div>
+        <table class="t-table">
+          <tr><th>مدين (م)</th><th>دائن (د)</th></tr>
+          <tr><td>260,000 (04/11)</td><td><span class="solde">260,000 (ر.م)</span></td></tr>
+          <tr class="total"><td>260,000</td><td>260,000</td></tr>
+        </table>
+      </div>
+      <div class="t-box">
+        <div class="t-title">حـ/ 700 المبيعات من البضائع</div>
+        <table class="t-table">
+          <tr><th>مدين (م)</th><th>دائن (د)</th></tr>
+          <tr><td><span class="solde">380,000 (ر.د)</span></td><td>380,000 (04/15)</td></tr>
+          <tr class="total"><td>380,000</td><td>380,000</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="footer">إعداد الأستاذ عبد القادر — prof abdelkader compta</div>
+</div>
+</body>
+</html>
+```

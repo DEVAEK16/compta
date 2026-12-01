@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حل التمرين الثالث | prof abdelkader compta</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1e3a8a; --primary-light: #eff6ff;
+      --accent: #0f766e; --accent-light: #f0fdfa;
+      --danger: #b91c1c; --danger-light: #fef2f2;
+      --success: #15803d; --success-light: #f0fdf4;
+      --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Cairo', Tahoma, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; direction: rtl; padding-bottom: 40px; }
+    header { background: linear-gradient(135deg, #1e3a8a 0%, #0f766e 100%); color: #fff; padding: 20px 16px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    header .brand { font-size: 0.9rem; letter-spacing: 1px; font-weight: 600; direction: ltr; display: inline-block; background: rgba(255,255,255,0.15); padding: 2px 12px; border-radius: 20px; }
+    header h1 { font-size: 1.4rem; margin-top: 6px; font-weight: 700; }
+    .container { max-width: 820px; margin: 18px auto; padding: 0 12px; }
+    .card { background: var(--card); border-radius: 14px; padding: 18px 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(15,23,42,0.06); border: 1px solid var(--border); }
+    .card h2 { font-size: 1.15rem; color: var(--primary); margin-bottom: 12px; padding-bottom: 6px; border-bottom: 2px solid var(--primary-light); }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 320px; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: center; }
+    th { background-color: var(--primary); color: #fff; font-weight: 700; }
+    tr:nth-child(even) td { background-color: #f8fafc; }
+    .text-right { text-align: right; }
+    .num { direction: ltr; display: inline-block; font-weight: 600; }
+    .badge-ok { background: var(--success-light); color: var(--success); padding: 2px 8px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; }
+    .badge-err { background: var(--danger-light); color: var(--danger); padding: 2px 8px; border-radius: 6px; font-weight: 700; font-size: 0.85rem; }
+    .total-row td { background: #e2e8f0 !important; font-weight: 700; color: #0f172a; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 20px; }
+    .nav-links a { text-decoration: none; background: #fff; color: var(--primary); border: 1px solid var(--primary); padding: 6px 14px; border-radius: 8px; font-size: 0.88rem; font-weight: 700; }
+    .nav-links a.active { background: var(--primary); color: #fff; }
+    footer { text-align: center; margin-top: 28px; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">prof abdelkader compta</div>
+    <h1>حل التمرين الثالث</h1>
+  </header>
+  <div class="container">
+    <div class="card">
+      <h2>1️⃣ تحديد التسجيل الصحيح من التسجيل الخاطئ</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>التاريخ</th>
+              <th>العملية</th>
+              <th>الحالة</th>
+              <th>التبرير</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="num">2026/06/01</span></td><td class="text-right">رصيد أول الشهر</td><td><span class="badge-ok">صحيح</span></td><td class="text-right">رصيد الصندوق دائماً مدين</td></tr>
+            <tr><td><span class="num">2026/06/04</span></td><td class="text-right">تحويل من البنك إلى الصندوق</td><td><span class="badge-err">خاطئ</span></td><td class="text-right">دخول أموال للصندوق يُسجّل في المدين</td></tr>
+            <tr><td><span class="num">2026/06/09</span></td><td class="text-right">شراء بضاعة نقداً</td><td><span class="badge-err">خاطئ</span></td><td class="text-right">خروج أموال من الصندوق يُسجّل في الدائن</td></tr>
+            <tr><td><span class="num">2026/06/14</span></td><td class="text-right">بيع بضاعة نقداً</td><td><span class="badge-err">خاطئ</span></td><td class="text-right">تحصيل نقدي يُسجّل في المدين</td></tr>
+            <tr><td><span class="num">2026/06/18</span></td><td class="text-right">تسديد دين المورد نقداً</td><td><span class="badge-err">خاطئ</span></td><td class="text-right">تسديد نقدي يُسجّل في الدائن</td></tr>
+            <tr><td><span class="num">2026/06/21</span></td><td class="text-right">تحصيل مبلغ من الزبون نقداً</td><td><span class="badge-ok">صحيح</span></td><td class="text-right">دخول أموال للصندوق في المدين</td></tr>
+            <tr><td><span class="num">2026/06/25</span></td><td class="text-right">تسديد فاتورة الكهرباء والماء نقداً</td><td><span class="badge-err">خاطئ</span></td><td class="text-right">مصروف مسدّد نقداً يُسجّل في الدائن</td></tr>
+            <tr><td><span class="num">2026/06/28</span></td><td class="text-right">تحويل من الصندوق إلى الحساب البريدي</td><td><span class="badge-ok">صحيح</span></td><td class="text-right">خروج أموال من الصندوق في الدائن</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>2️⃣ إعادة تشكيل حساب الصندوق بشكل صحيح</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>التاريخ</th>
+              <th>البيان</th>
+              <th>مدين</th>
+              <th>دائن</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="num">2026/06/01</span></td><td class="text-right">رصيد أول الشهر</td><td><span class="num">120,000</span></td><td></td></tr>
+            <tr><td><span class="num">2026/06/04</span></td><td class="text-right">تحويل مبلغ من الحساب البنكي إلى الصندوق</td><td><span class="num">180,000</span></td><td></td></tr>
+            <tr><td><span class="num">2026/06/09</span></td><td class="text-right">شراء بضاعة نقداً</td><td></td><td><span class="num">160,000</span></td></tr>
+            <tr><td><span class="num">2026/06/14</span></td><td class="text-right">بيع بضاعة نقداً</td><td><span class="num">110,000</span></td><td></td></tr>
+            <tr><td><span class="num">2026/06/18</span></td><td class="text-right">تسديد دين المورد نقداً</td><td></td><td><span class="num">140,000</span></td></tr>
+            <tr><td><span class="num">2026/06/21</span></td><td class="text-right">تحصيل مبلغ من الزبون نقداً</td><td><span class="num">90,000</span></td><td></td></tr>
+            <tr><td><span class="num">2026/06/25</span></td><td class="text-right">تسديد فاتورة الكهرباء والماء نقداً</td><td></td><td><span class="num">50,000</span></td></tr>
+            <tr><td><span class="num">2026/06/28</span></td><td class="text-right">تحويل من الصندوق إلى الحساب الجاري البريدي</td><td></td><td><span class="num">100,000</span></td></tr>
+            <tr>
+              <td><span class="num">2026/06/30</span></td>
+              <td class="text-right"><strong>رصيد نهاية الشهر (رصيد مدين)</strong></td>
+              <td></td>
+              <td><span style="border:1.5px solid var(--accent); background:var(--accent-light); color:var(--accent); padding:2px 8px; border-radius:5px; font-weight:700;"><span class="num">50,000</span></span></td>
+            </tr>
+            <tr class="total-row">
+              <td colspan="2">المجموع</td>
+              <td><span class="num">500,000</span></td>
+              <td><span class="num">500,000</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="nav-links">
+      <a href="ex1.html">التمرين 1</a>
+      <a href="ex2.html">التمرين 2</a>
+      <a href="ex3.html" class="active">التمرين 3</a>
+      <a href="ex4.html">التمرين 4</a>
+      <a href="ex5.html">التمرين 5</a>
+      <a href="ex6.html">التمرين 6</a>
+    </div>
+  </div>
+  <footer>&copy; 2026 prof abdelkader compta — جميع الحقوق محفوظة</footer>
+</body>
+</html>
